@@ -16,7 +16,7 @@ MAX_CHARS = 280
 
 CALL = "BTC/USD $50,750 at 21:00 WIB, 5 Dec 2026."
 EVIDENCE = (
-    "Down 12% in 24h after breaking $59,050 then $52,000, "
+    "Down 12% in 24h from $58,800 after breaking $59,050 then $52,000, "
     "and every bounce is sold. "
     "Momentum points to a test of the $50,990 low, "
     "with $50,000 the next magnet."
